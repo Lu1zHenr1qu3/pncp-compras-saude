@@ -1,5 +1,9 @@
 # pncp-compras-saude
 
+<p align="center">
+  <img src="./capa.png" alt="Capa PNCP Compras Saúde" width="100%">
+</p>
+
 Pipeline de dados públicos do [PNCP](https://www.gov.br/pncp/pt-br) focado em compras de **saúde e odontologia** em São Paulo (pregão eletrônico), com carga no Supabase e dashboard no Power BI.
 
 Estágio / portfólio — Medlaser (BI).
